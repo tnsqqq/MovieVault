@@ -1,0 +1,5 @@
+com\movievault\UserControllerTest.class
+com\movievault\PasswordEncoderTest.class
+com\movievault\AppTest.class
+com\movievault\UserRepositoryTest.class
+com\movievault\UserValidationTest.class
